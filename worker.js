@@ -1,0 +1,1 @@
+export default {async fetch(r){const u=new URL(r.url).searchParams.get("url"); const res=await fetch(u); return new Response(res.body,{headers:{"Access-Control-Allow-Origin":"*"}})}}
